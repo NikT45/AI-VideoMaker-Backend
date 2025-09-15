@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/nikolastanner/Coding/STARTUP/aivideo/nugget-app/**)",
+      "Read(//Users/nikolastanner/Coding/STARTUP/aivideo/test/**)",
+      "Bash(npm install)",
+      "WebSearch",
+      "WebFetch(domain:docs.fal.ai)",
+      "WebFetch(domain:fal.ai)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
